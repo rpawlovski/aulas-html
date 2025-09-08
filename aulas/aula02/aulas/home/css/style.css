@@ -1,0 +1,21 @@
+body{
+    background-image: linear-gradient(to right, red 10%, orange 50%, green 70%, purple 100%);
+    font-family: "Roboto", sans-serif;
+}
+h1{
+    font-weight: 400;
+    
+    margin: 50px 100px;
+    border: 5px solid black;
+     font-style: italic;
+}
+.aluno{
+    color: brown;
+}
+#manot{
+    color: rgb(214, 252, 2);
+}
+p{
+    font-weight: 100;
+    text-decoration: underline;
+}
